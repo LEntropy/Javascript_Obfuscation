@@ -1,0 +1,53 @@
+<script src="jsencdt.js">
+시큐어 코딩(소스코드 추천 방식)
+AWS기반 웹페이지 코딩 -> 1불 이상 알람
+
+EC2 -> Linux2 -> apache 
+XAMPP
+
+
+user interface
+
+what should i do
+1. string obfuscate(clear)
+2. webpage option add
+-class method add (ex.console.log) // 파이썬 파일 건드려야댐 아
+-how obfuscate
+	-deadcode 유뮤
+	-변수명, 함수난독화 유무
+	-클래스명 난독화 유무
+	-객체접근 난독화 유뮤
+	-wrapping 유무
+	-flow control 유무
+	-simplyfy 유무
+-secure coding
+-downlaod
+3.drag and drop box(clear)
+4. code mirror(clear)
+4.5 file deleting
+5.aws
+6. secure coding page 만들기
+-https 강제적용
+-xss 공격 방지
+-json parsing 안전한 사용 적용
+7. js_난독화 확인 버튼
+8. api 서버 만들기(희망)
+
+post 에러 수정
+object,class 버튼 삭제
+
+class_method 추가
+
+
+aws root password
+sideoff4512!
+
+key fare
+Philosophyz
+cucumber
+
+server.key
+cucumber123
+
+
+

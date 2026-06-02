@@ -1,0 +1,1 @@
+{"file_path":0,"js_code":"var message = \u0022Hello, world!\u0022;\r\ndocument.write(\u0022\u003Cp\u003E\u0022 + message + \u0022\u003C/p\u003E\u0022);\r\nvar password = \u0022mySecretPassword\u0022;\r\nvar userData = {\r\n  user: \u0022alice\u0022,\r\n  password: \u0022securePwd123\u0022\r\n};","https":"on","xss":"on","safe_json":"on"}

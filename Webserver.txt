@@ -1,0 +1,3 @@
+root pw : cucumber123
+db root pw : cucumber123
+smb pw : cucumber123
